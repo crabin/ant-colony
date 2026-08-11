@@ -1,0 +1,7 @@
+include README.md
+recursive-include configs *.json
+include docs/algorithm.md
+include docs/controls.md
+recursive-include docs/screenshots *.png
+recursive-include benchmarks *.py *.json
+recursive-include tests *.py

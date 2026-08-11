@@ -1,0 +1,134 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15",
+  "pid": 53156,
+  "scenario": "open",
+  "seed": 1,
+  "requested_seconds": 1800.0,
+  "steps": 108000,
+  "wall_seconds": 407.982,
+  "samples": [
+    {
+      "simulation_time": 120.0,
+      "ants": 500,
+      "delivered_food": 714,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 240.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 360.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 480.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 600.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 720.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 840.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 960.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1080.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1200.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1320.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1440.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1560.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1680.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    },
+    {
+      "simulation_time": 1800.0,
+      "ants": 500,
+      "delivered_food": 800,
+      "remaining_food": 0,
+      "peak_rss_mib": 39.328
+    }
+  ],
+  "summary": {
+    "scenario": "open",
+    "seed": 1,
+    "simulation_time": 1800.0,
+    "ants": 500,
+    "searching": 500,
+    "returning": 0,
+    "remaining_food": 0,
+    "carrying_food": 0,
+    "delivered_food": 800,
+    "delivery_rate": 0.0,
+    "first_delivery_time": 36.23333333333256,
+    "home_pheromone": 0.0,
+    "food_pheromone": 0.0,
+    "stuck_events": 0
+  },
+  "state_digest": "d7379e3995a1ad256d5f0c3882724e637bec36866a2024ee2d0cd104b680c0a2"
+}

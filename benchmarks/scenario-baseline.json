@@ -1,0 +1,56 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15",
+  "seconds_per_scenario": 180.0,
+  "wall_seconds": 176.994,
+  "results": [
+    {
+      "scenario": "open",
+      "seed": 1,
+      "simulation_time": 180.0,
+      "ants": 500,
+      "searching": 500,
+      "returning": 0,
+      "remaining_food": 0,
+      "carrying_food": 0,
+      "delivered_food": 800,
+      "delivery_rate": 0.0,
+      "first_delivery_time": 36.23333333333256,
+      "home_pheromone": 79.65096390620602,
+      "food_pheromone": 22.940316830303345,
+      "stuck_events": 0
+    },
+    {
+      "scenario": "wall",
+      "seed": 2,
+      "simulation_time": 180.0,
+      "ants": 500,
+      "searching": 368,
+      "returning": 132,
+      "remaining_food": 548,
+      "carrying_food": 132,
+      "delivered_food": 220,
+      "delivery_rate": 0.9,
+      "first_delivery_time": 52.34999999999831,
+      "home_pheromone": 721.7031773833514,
+      "food_pheromone": 4417.018773748183,
+      "stuck_events": 0
+    },
+    {
+      "scenario": "double",
+      "seed": 3,
+      "simulation_time": 180.0,
+      "ants": 500,
+      "searching": 443,
+      "returning": 57,
+      "remaining_food": 624,
+      "carrying_food": 57,
+      "delivered_food": 319,
+      "delivery_rate": 2.7666666666666666,
+      "first_delivery_time": 45.716666666665354,
+      "home_pheromone": 1794.2081402654876,
+      "food_pheromone": 1994.4621753554165,
+      "stuck_events": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15",
+  "results": [
+    {
+      "population": 500,
+      "steps": 300,
+      "elapsed_seconds": 1.312426,
+      "steps_per_second": 228.584,
+      "microseconds_per_ant_step": 8.75,
+      "delivered_food": 0
+    },
+    {
+      "population": 1000,
+      "steps": 300,
+      "elapsed_seconds": 2.633875,
+      "steps_per_second": 113.901,
+      "microseconds_per_ant_step": 8.78,
+      "delivered_food": 0
+    },
+    {
+      "population": 2000,
+      "steps": 300,
+      "elapsed_seconds": 5.279306,
+      "steps_per_second": 56.826,
+      "microseconds_per_ant_step": 8.799,
+      "delivered_food": 0
+    }
+  ]
+}
