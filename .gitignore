@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+benchmark-results*.json
+.DS_Store
+
+
+# Local planning, research, acceptance, and knowledge-graph artifacts
+.codebase-memory/
+IMPLEMENTATION_PLAN.md
+findings.md
+progress.md
+task_plan.md
+docs/acceptance.md
+docs/ant-colony-optimization.md

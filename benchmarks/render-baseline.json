@@ -1,0 +1,13 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15",
+  "driver": "dummy",
+  "resolution": [
+    1260,
+    720
+  ],
+  "population": 500,
+  "frames": 300,
+  "elapsed_seconds": 1.783127,
+  "frames_per_second": 168.244
+}
